@@ -1,0 +1,99 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark-theme {
+    background: #0b1120;
+    color: #f1f5f9;
+}
+
+body.light-theme {
+    background: #f8fafc;
+    color: #172033;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+::selection {
+    background: #8b5cf6;
+    color: white;
+}
+
+.dark-theme .portfolio-card,
+.dark-theme .skill-card,
+.dark-theme .project-card,
+.dark-theme .certificate-card,
+.dark-theme .contact-form,
+.dark-theme .contact-info-card {
+    background: #151f33;
+    color: #f1f5f9;
+    border-color: #26344d;
+}
+
+.light-theme .portfolio-card,
+.light-theme .skill-card,
+.light-theme .project-card,
+.light-theme .certificate-card,
+.light-theme .contact-form,
+.light-theme .contact-info-card {
+    background: white;
+    color: #172033;
+    border-color: #e2e8f0;
+}
+
+.dark-theme p,
+.dark-theme .education-item p,
+.dark-theme .education-item small {
+    color: #cbd5e1;
+}
+
+.light-theme p,
+.light-theme .education-item p,
+.light-theme .education-item small {
+    color: #64748b;
+}
+
+.dark-theme .form-control {
+    background: #0b1120;
+    color: white;
+    border-color: #334155;
+}
+
+.dark-theme .form-control::placeholder {
+    color: #94a3b8;
+}
+
+.dark-theme .form-control:focus {
+    background: #0b1120;
+    color: white;
+}
+
+.light-theme .form-control {
+    background: #fff;
+    color: #172033;
+}
+
+.dark-theme .navbar-toggler {
+    background-color: #e2e8f0;
+}
